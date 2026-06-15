@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>David Mwangi's Birthday Celebration!</title>
+    <style>
+        :root {
+            --bg-color: #121212;
+            --card-bg: #1e1e1e;
+            --accent-color: #d4af37; /* Elegant Gold */
+            --text-color: #ffffff;
+            --text-muted: #a0a0a0;
+            --warning-color: #e67e22; /* Playful alert color */
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .invitation-card {
+            background-color: var(--card-bg);
+            border: 1px solid #333;
+            border-radius: 16px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+            max-width: 500px;
+            width: 100%;
+            padding: 40px;
+            text-align: center;
+            box-sizing: border-box;
+        }
+
+        .header h1 {
+            font-size: 2.2rem;
+            color: var(--accent-color);
+            margin-bottom: 5px;
+            letter-spacing: 2px;
+        }
+
+        .header h2 {
+            font-size: 1.8rem;
+            margin-top: 10px;
+            color: #ffffff;
+            text-transform: uppercase;
+        }
+
+        .header p {
+            font-size: 1.1rem;
+            color: var(--text-muted);
+            margin-top: 0;
+        }
+
+        .details-section {
+            margin: 30px 0;
+            border-top: 1px solid #333;
+            border-bottom: 1px solid #333;
+            padding: 20px 0;
+        }
+
+        .detail-item {
+            margin: 15px 0;
+            font-size: 1.1rem;
+        }
+
+        .detail-item strong {
+            color: var(--accent-color);
+        }
+
+        .direction-section {
+            margin-top: 25px;
+            text-align: left;
+        }
+
+        .direction-section h3 {
+            color: var(--accent-color);
+            margin-bottom: 15px;
+            text-align: center;
+        }
+
+        .directions-text {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+            line-height: 1.6;
+            margin-bottom: 20px;
+            background: #252525;
+            padding: 15px;
+            border-radius: 8px;
+            border-left: 4px solid var(--accent-color);
+        }
+
+        .warning-note {
+            color: var(--warning-color);
+            font-style: italic;
+            margin-top: 10px;
+            display: block;
+            font-weight: bold;
+        }
+
+        .btn-container {
+            text-align: center;
+            margin-top: 15px;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: var(--accent-color);
+            color: #000;
+            text-decoration: none;
+            padding: 12px 25px;
+            font-weight: bold;
+            border-radius: 25px;
+            transition: transform 0.2s, background-color 0.2s;
+            cursor: pointer;
+            border: none;
+        }
+
+        .btn:hover {
+            transform: scale(1.05);
+            background-color: #f1c40f;
+        }
+
+        .rsvp-footer {
+            margin-top: 35px;
+            font-size: 0.9rem;
+            color: var(--text-muted);
+            text-align: center;
+        }
+
+        .phone-link {
+            display: block;
+            margin-top: 8px;
+            font-size: 1.2rem;
+            color: var(--accent-color);
+            text-decoration: none;
+            font-weight: bold;
+            transition: color 0.2s;
+        }
+
+        .phone-link:hover {
+            color: #ffffff;
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="invitation-card">
+        <div class="header">
+            <h1>YOU'RE INVITED!</h1>
+            <p>Join us in celebrating the birthday of</p>
+            <h2>David Mwangi</h2>
+        </div>
+
+        <div class="details-section">
+            <div class="detail-item">
+                <strong>DATE:</strong> thursday, June 11, 2026
+            </div>
+            <div class="detail-item">
+                <strong>TIME:</strong> 2:00 PM Onwards
+            </div>
+        </div>
+
+        <div class="direction-section">
+            <h3>📍 Venue & Directions</h3>
+            <div class="directions-text">
+                <strong>Location:</strong> Kandudu Estate, Murang'a.<br><br>
+                <strong>Route Guide:</strong> Take a right turn near <strong>Oaks Apartment</strong>, then head straight. Once you arrive at the junction, walk 50 meters and knock on the <strong>big golden brown gate</strong> on your right.
+                <span class="warning-note">⚠️ Note: Wait for me to open it or I'll just ignore you!</span>
+            </div>
+            <div class="btn-container">
+                <a href="https://maps.google.com" target="_blank" class="btn">Open Maps Pin</a>
+            </div>
+        </div>
+
+        <div class="rsvp-footer">
+            <p>Kindly RSVP or call if you need help finding the gate:</p>
+            <a href="tel:0758609154" class="phone-link">📞 0758609154</a>
+        </div>
+    </div>
+
+</body>
+</html>
